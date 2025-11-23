@@ -77,7 +77,9 @@ class TestBooksCollector:
         collector_with_books.delete_book_from_favorites("Книга 2")    
         assert collector_with_books.get_list_of_favorites_books() == ["Книга 1"]
 
-    def get_list_of_favorites_books(self, collector_with_books):
+    def test_get_list_of_favorites_books(self, collector_with_books):
         collector_with_books.add_book_in_favorites("Книга 1")
         collector_with_books.add_book_in_favorites("Книга 2")
         assert collector_with_books.get_list_of_favorites_books() == ["Книга 1", "Книга 2"]
+
+        
